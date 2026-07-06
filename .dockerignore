@@ -1,0 +1,10 @@
+wb-api/node_modules
+wb-api/dist
+.git
+wb-api/.env
+wb-api/.env.local
+wb-api/.gitignore
+README.md
+.vscode
+.idea
+*.log

@@ -1,0 +1,12 @@
+services:
+  app:
+    build:
+      context: ./wb-api           # Путь к папке с Dockerfile
+      dockerfile: Dockerfile       # Dockerfile лежит прямо в wb-api
+    container_name: wb-api-app
+    restart: unless-stopped
+    working_dir: /var/www
+    volumes:
+      - ./wb-api:/var/www          # Монтируем папку wb-api внутрь контейнера
+    ports:
+      - "8000:8000"
